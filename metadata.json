@@ -1,0 +1,6 @@
+{
+  "name": "Web Developer Portfolio",
+  "description": "An interactive, modern portfolio website for a full-stack web developer featuring live project demos, interactive quote calculator, developer terminal, and customizable profile.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
